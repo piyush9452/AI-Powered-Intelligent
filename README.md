@@ -2,6 +2,12 @@
 
 An intelligent, verifiable Excel automation system that applies a **Farmer Extract** (deliveries, Sale Price, MRP) to a **Product Catalogue**. It matches products even when names differ, and never forces a match. Every exception gets an explanation, and the updated workbook is verified cell by cell before release.
 
+**🚀 Live app:** https://ai-powered-intelligent-jp7ocbdaiq6rfhg2ek2nqk.streamlit.app/
+
+**▶️ Live demo with the sample files pre-loaded:** https://ai-powered-intelligent-jp7ocbdaiq6rfhg2ek2nqk.streamlit.app/?demo=1
+
+> Hosted on Streamlit Community Cloud. The app may sleep after a few days without traffic; click **"Yes, get this app back up!"** and wait ~30 s. The hosted version uses the built-in TF-IDF semantic backend (PyTorch is too large for the free tier) and makes the same match decisions as the full sentence-transformers setup.
+
 ![Overview](docs/screenshots/01_overview.png)
 
 ---
@@ -169,7 +175,9 @@ pip install -r requirements-semantic.txt      # optional: sentence-transformers 
 
 ## 8. Running
 
-**Dashboard**
+**Online (no installation):** open https://ai-powered-intelligent-jp7ocbdaiq6rfhg2ek2nqk.streamlit.app/?demo=1
+
+**Dashboard (local)**
 ```bash
 streamlit run app.py
 # or open with the sample files pre-loaded:
