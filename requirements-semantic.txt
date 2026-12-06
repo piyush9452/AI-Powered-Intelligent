@@ -1,0 +1,4 @@
+# Optional Layer-4 semantic matching with dense embeddings (pulls in PyTorch, ~1 GB).
+# Without it the app falls back to a built-in TF-IDF character n-gram model.
+-r requirements.txt
+sentence-transformers>=3.0

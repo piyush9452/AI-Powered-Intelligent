@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.tmp
+# local run state (re-created on every run)
+output/processing_ledger.json
+output/manual_review_log.jsonl
+output/sync.log*

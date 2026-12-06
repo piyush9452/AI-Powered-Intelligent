@@ -1,0 +1,9 @@
+# Core (required)
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+xlrd>=2.0          # legacy binary .xls support
+rapidfuzz>=3.9
+streamlit>=1.50
+plotly>=5.24
+pytest>=8.0
